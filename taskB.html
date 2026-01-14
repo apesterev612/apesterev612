@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <script type="text/javascript">
+        // Duration in milliseconds to wait while the Kameleoon application file is loaded
+        var kameleoonLoadingTimeout = 1000;
+
+        window.kameleoonQueue = window.kameleoonQueue || [];
+        window.kameleoonStartLoadTime = new Date().getTime();
+        if (!document.getElementById("kameleoonLoadingStyleSheet") && !window.kameleoonDisplayPageTimeOut) {
+            var kameleoonS = document.getElementsByTagName("script")[0];
+            var kameleoonCc = "* { visibility: hidden !important; background-image: none !important; }";
+            var kameleoonStn = document.createElement("style");
+            kameleoonStn.type = "text/css";
+            kameleoonStn.id = "kameleoonLoadingStyleSheet";
+            if (kameleoonStn.styleSheet) {
+                kameleoonStn.styleSheet.cssText = kameleoonCc;
+            } else {
+                kameleoonStn.appendChild(document.createTextNode(kameleoonCc));
+            }
+            kameleoonS.parentNode.insertBefore(kameleoonStn, kameleoonS);
+            window.kameleoonDisplayPage = function (fromEngine) {
+                if (!fromEngine) {
+                    window.kameleoonTimeout = true;
+                }
+                if (kameleoonStn.parentNode) {
+                    kameleoonStn.parentNode.removeChild(kameleoonStn);
+                }
+            };
+            window.kameleoonDisplayPageTimeOut = window.setTimeout(window.kameleoonDisplayPage, kameleoonLoadingTimeout);
+        }
+    </script>
+    <script type="text/javascript" src="//su3nkr96kg.kameleoon.io/engine.js" async="true" fetchpriority="high"></script>
+    <style>
+        .container {
+            width: 100px;
+            height: 50px;
+            background-color: cyan;
+        }
+
+        .bottom-spacing {
+            margin-bottom: 0.5em;
+        }
+    </style>
+</head>
+<body>
+<div>
+    <h1>Заголовок</h1>
+    <div style="flex: 1 0;">
+        <div class="container bottom-spacing">A</div>
+        <div class="container bottom-spacing">B</div>
+        <div class="container bottom-spacing">C</div>
+        <div class="container bottom-spacing">D</div>
+        <div class="container bottom-spacing">E</div>
+        <div class="container bottom-spacing">F</div>
+        <div class="container bottom-spacing">
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="e5OcFgV8Sn91"
+                 viewBox="0 0 600 600" shape-rendering="geometricPrecision" text-rendering="geometricPrecision"
+                 project-id="88e11b4406dc4bdcb4a5e94a18cef9c9" export-id="c82eb984a9964ba9aa833722ed306bc7"
+                 cached="false" width="50" height="50" style="background-color:#180141">
+                <defs>
+                    <linearGradient id="e5OcFgV8Sn94-fill" x1="240.271632" y1="309.009212" x2="357.138883"
+                                    y2="162.707706" spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn94-fill-0" offset="1%" stop-color="#df1d57"/>
+                        <stop id="e5OcFgV8Sn94-fill-1" offset="67.8492%" stop-color="#881b8a"/>
+                        <stop id="e5OcFgV8Sn94-fill-2" offset="100%" stop-color="#771b94"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn96-fill" x1="335.55" y1="243.09" x2="181.45" y2="250.85"
+                                    spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn96-fill-0" offset="1%" stop-color="#4b2792"/>
+                        <stop id="e5OcFgV8Sn96-fill-1" offset="52%" stop-color="#652196"/>
+                        <stop id="e5OcFgV8Sn96-fill-2" offset="100%" stop-color="#781c99"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn97-fill" x1="327.990476" y1="243.474259" x2="142.06523"
+                                    y2="188.143338" spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn97-fill-0" offset="0%" stop-color="#4b2792"/>
+                        <stop id="e5OcFgV8Sn97-fill-1" offset="29%" stop-color="#4f2693"/>
+                        <stop id="e5OcFgV8Sn97-fill-2" offset="60%" stop-color="#5d2395"/>
+                        <stop id="e5OcFgV8Sn97-fill-3" offset="93%" stop-color="#721d98"/>
+                        <stop id="e5OcFgV8Sn97-fill-4" offset="100%" stop-color="#781c99"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn98-fill" x1="325.51" y1="239.5" x2="204.63" y2="152.98"
+                                    spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn98-fill-0" offset="1%" stop-color="#4b2792"/>
+                        <stop id="e5OcFgV8Sn98-fill-1" offset="35%" stop-color="#612295"/>
+                        <stop id="e5OcFgV8Sn98-fill-2" offset="72%" stop-color="#721d98"/>
+                        <stop id="e5OcFgV8Sn98-fill-3" offset="100%" stop-color="#781c99"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn910-fill" x1="341.38" y1="145.83" x2="413.1" y2="181.24"
+                                    spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn910-fill-0" offset="0%" stop-color="#f44403"/>
+                        <stop id="e5OcFgV8Sn910-fill-1" offset="0%" stop-color="#f44503"/>
+                        <stop id="e5OcFgV8Sn910-fill-2" offset="31%" stop-color="#f96e03"/>
+                        <stop id="e5OcFgV8Sn910-fill-3" offset="59%" stop-color="#fc8c02"/>
+                        <stop id="e5OcFgV8Sn910-fill-4" offset="83%" stop-color="#fe9e02"/>
+                        <stop id="e5OcFgV8Sn910-fill-5" offset="100%" stop-color="#ffa502"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn911-fill" x1="357.08" y1="221.33" x2="376.25" y2="177.6"
+                                    spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn911-fill-0" offset="0%" stop-color="#ffa502"/>
+                        <stop id="e5OcFgV8Sn911-fill-1" offset="90%" stop-color="#f54e03"/>
+                        <stop id="e5OcFgV8Sn911-fill-2" offset="100%" stop-color="#f44403"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn912-fill" x1="302.71" y1="132.41" x2="356.4" y2="206.73"
+                                    spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn912-fill-0" offset="1%" stop-color="#df1d57"/>
+                        <stop id="e5OcFgV8Sn912-fill-1" offset="20%" stop-color="#db1d59"/>
+                        <stop id="e5OcFgV8Sn912-fill-2" offset="39%" stop-color="#cf1d61"/>
+                        <stop id="e5OcFgV8Sn912-fill-3" offset="59%" stop-color="#ba1c6d"/>
+                        <stop id="e5OcFgV8Sn912-fill-4" offset="79%" stop-color="#9e1c7d"/>
+                        <stop id="e5OcFgV8Sn912-fill-5" offset="99%" stop-color="#791b93"/>
+                        <stop id="e5OcFgV8Sn912-fill-6" offset="100%" stop-color="#771b94"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn913-fill" x1="314.79" y1="172.87" x2="390.03" y2="203.02"
+                                    spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn913-fill-0" offset="0%" stop-color="#f2f2f2"/>
+                        <stop id="e5OcFgV8Sn913-fill-1" offset="21%" stop-color="#f2f0ef"/>
+                        <stop id="e5OcFgV8Sn913-fill-2" offset="36%" stop-color="#f1eae6"/>
+                        <stop id="e5OcFgV8Sn913-fill-3" offset="48%" stop-color="#efe0d7"/>
+                        <stop id="e5OcFgV8Sn913-fill-4" offset="58%" stop-color="#ecd1c2"/>
+                        <stop id="e5OcFgV8Sn913-fill-5" offset="69%" stop-color="#e9bea7"/>
+                        <stop id="e5OcFgV8Sn913-fill-6" offset="78%" stop-color="#e5a785"/>
+                        <stop id="e5OcFgV8Sn913-fill-7" offset="87%" stop-color="#e08c5d"/>
+                        <stop id="e5OcFgV8Sn913-fill-8" offset="96%" stop-color="#da6d2f"/>
+                        <stop id="e5OcFgV8Sn913-fill-9" offset="100%" stop-color="#d75b15"/>
+                    </linearGradient>
+                    <linearGradient id="e5OcFgV8Sn915-fill" x1="241.157162" y1="306.337393" x2="210.486857"
+                                    y2="352.84069" spreadMethod="pad" gradientUnits="userSpaceOnUse"
+                                    gradientTransform="translate(0 0)">
+                        <stop id="e5OcFgV8Sn915-fill-0" offset="0%" stop-color="#df1d57"/>
+                        <stop id="e5OcFgV8Sn915-fill-1" offset="18%" stop-color="#da1d5a"/>
+                        <stop id="e5OcFgV8Sn915-fill-2" offset="38%" stop-color="#cc1d62"/>
+                        <stop id="e5OcFgV8Sn915-fill-3" offset="60%" stop-color="#b51c70"/>
+                        <stop id="e5OcFgV8Sn915-fill-4" offset="83%" stop-color="#941c83"/>
+                        <stop id="e5OcFgV8Sn915-fill-5" offset="100%" stop-color="#771b94"/>
+                    </linearGradient>
+                </defs>
+                <g transform="matrix(.65 0 0 0.65 114.19855 153.516322)">
+                    <g transform="matrix(2 0 0 2-301.233018-225.35952)">
+                        <path d="M351.399319,204.061943c-.334587,22.391628-10.558377,108.625645-117.810505,108.928965c11.062208-21.087334,20.451971-74.634139,21.231971-81.514139C259.717634,186.368732,293.090179,145.272372,333.17,131.3c13.465891,22.040945,19.768513,46.978918,18.229319,72.761943Z"
+                              fill="url(#e5OcFgV8Sn94-fill)" stroke-miterlimit="1"/>
+                        <g>
+                            <path d="M336.6,221.73c-8.502998,31.284517-36.905531,52.997761-69.325,52.997761s-60.822002-21.713244-69.325-52.997761Z"
+                                  fill="url(#e5OcFgV8Sn96-fill)" stroke-miterlimit="1"/>
+                            <path d="M336.6,221.76c-19.940393,28.94831-56.79915,40.953487-89.963293,29.301726s-54.414393-44.07273-51.866707-79.131726Z"
+                                  fill="url(#e5OcFgV8Sn97-fill)" stroke-miterlimit="1"/>
+                            <path d="M336.6,221.71c-28.715286,20.270324-67.448739,18.797159-94.541399-3.595729s-35.830952-60.156534-21.328601-92.174271Z"
+                                  fill="url(#e5OcFgV8Sn98-fill)" stroke-miterlimit="1"/>
+                        </g>
+                        <g transform="matrix(.963777-.266709 0.266709 0.963777-46.196013 101.335035)">
+                            <path d="M410.21,186.21c.005352,5.952882-.915666,11.870342-2.73,17.54-13.246445-12.459121-30.735693-19.433294-48.914274-19.92033q.21-3.87.201105-8.066544c.072199-15.988076-2.560842-31.783868-7.743519-46.908803L352.84,128.83c31.686194.005522,57.37,25.693806,57.37,57.38Z"
+                                  fill="url(#e5OcFgV8Sn910-fill)" stroke-miterlimit="1"/>
+                            <path d="M385.69,189.53c-6.019786,17.211747-19.717776,30.542659-37.133869,35.942824c6.15-11.94.120247-43.771574.120247-43.771574s22.705174,1.089355,37.013622,7.82875Z"
+                                  fill="url(#e5OcFgV8Sn911-fill)" stroke-miterlimit="1"/>
+                            <path d="M358.69,183.65l-.08,1.41c-.75,16.15-4,28.43-10.15,40.35-26.48-.15-53.85-18-53.85-48.14c0-26.59,25.84-48.7,56.57-48.41v0c5.182677,15.124935,7.792199,31.011924,7.72,47q0,3.92-.21,7.79Z"
+                                  fill="url(#e5OcFgV8Sn912-fill)" stroke-miterlimit="1"/>
+                            <path d="M358.9,175.83q0,3.94-.21,7.82l-.08,1.41c-.75,16.15-3.91,28.5-10,40.42-1.29,0-2.7-.13-4-.22-14.55-1.74-27.94-14.2-32.45-31.81-5.6-21.85,4.61-43.35,22.8-48c7.206504-1.783318,14.817341-.850652,21.38,2.62c1.723808,9.152323,2.580933,18.446778,2.56,27.76Z"
+                                  fill="url(#e5OcFgV8Sn913-fill)" stroke-miterlimit="1"/>
+                            <path d="M83.587,43.768c0,4.651-7.023,4.641-7.023,0c.032339-1.916248,1.594979-3.45274,3.5115-3.45274s3.479161,1.536492,3.5115,3.45274Z"
+                                  transform="matrix(3.530342 0 0 3.530342 55.959452 23.729269)" fill="#333"
+                                  stroke-miterlimit="1"/>
+                        </g>
+                        <path d="M242.5,303.82l-38.05,34.37c0,0,15.13,11.06,31.6-2c6.09-6,14.95-18.28,6.45-32.37Z"
+                              transform="matrix(.903148 0.42933-.42933 0.903148 155.597287-80.375559)"
+                              fill="url(#e5OcFgV8Sn915-fill)" stroke-miterlimit="1"/>
+                    </g>
+                </g>
+            </svg>
+        </div>
+        <div class="container">
+            <button>CLICK ME</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
